@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CineFlix - Plateforme de streaming de films et séries">
+    <title>CineFlix - Votre plateforme de streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête -->
+    <header class="en-tete">
+        <div class="conteneur-principal">
+            <nav class="navigation">
+                <div class="logo">
+                    Cine<span class="logo-accent">Flix</span>
+                </div>
+                
+                <ul class="menu-navigation">
+                    <li><a href="#accueil" class="lien-nav actif">Home</a></li>
+                    <li><a href="#category" class="lien-nav">Category</a></li>
+                    <li><a href="#live" class="lien-nav">LIVE</a></li>
+                </ul>
+
+                <div class="barre-recherche">
+                    <input type="search" placeholder="Search" class="champ-recherche">
+                    <button class="bouton-recherche">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <button class="bouton-menu-mobile" aria-label="Menu">
+                    <span class="ligne-menu"></span>
+                    <span class="ligne-menu"></span>
+                    <span class="ligne-menu"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="menu-mobile">
+        <div class="menu-mobile-contenu">
+            <button class="bouton-fermer-menu">&times;</button>
+            <ul class="liste-menu-mobile">
+                <li><a href="#accueil" class="lien-mobile">Home</a></li>
+                <li><a href="#category" class="lien-mobile">Category</a></li>
+                <li><a href="#live" class="lien-mobile">LIVE</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Section Hero -->
+        <section id="accueil" class="section-hero">
+            <div class="hero-arriere-plan">
+                <img src="images/John-Wick-3.jpg" alt="Background" class="image-hero">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <div class="conteneur-principal">
+                <div class="hero-contenu">
+                    <div class="badges-film">
+                        <span class="badge">Action</span>
+                        <span class="badge">2021</span>
+                        <span class="badge">2h 28min</span>
+                        <span class="badge">4K</span>
+                    </div>
+                    
+                    <h1 class="titre-hero">Mortal Kombat</h1>
+                    
+                    <p class="description-hero">
+                        MMA fighter Cole Young seeks out Earth's greatest champions in order to stand against 
+                        the enemies of Outworld in a high stakes battle for the universe.
+                    </p>
+                    
+                    <div class="boutons-hero">
+                        <button class="bouton bouton-principal">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                            </svg>
+                            Watch Now
+                        </button>
+                        <button class="bouton bouton-secondaire">More Info</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Films -->
+        <section class="section-films">
+            <div class="conteneur-principal">
+                <div class="entete-section">
+                    <h2 class="titre-section">Trending Movies</h2>
+                    
+                    <div class="controles-films">
+                        <div class="selecteurs">
+                            <select class="selecteur">
+                                <option>Genre</option>
+                                <option>Action</option>
+                                <option>Comedy</option>
+                                <option>Drama</option>
+                            </select>
+                            
+                            <select class="selecteur">
+                                <option>Year</option>
+                                <option>2024</option>
+                                <option>2023</option>
+                                <option>2022</option>
+                            </select>
+                        </div>
+
+                        <div class="onglets-tri">
+                            <button class="onglet actif">Featured</button>
+                            <button class="onglet">Popular</button>
+                            <button class="onglet">Newest</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carrousel Films 1 -->
+                <div class="carrousel-films">
+                    <button class="bouton-carrousel bouton-precedent" aria-label="Précédent">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="grille-films" data-carrousel="1">
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/red-notice.jpg" alt="red-notice">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">red-notice</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action/Comedy</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/spider-men.jpg" alt="Nobody">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">spider-men:Homecoming</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action/Aventure</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2017</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/matrix.jpg" alt="The Matrix ">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">The Matrix </h3>
+                                <h3 > Resurrections</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Sci-fi/Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/dune.jpg" alt="Wrath of Man">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Dune</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Sci-fi/Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/eternals.jpg" alt="eternals">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Eternals</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Animation/Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="bouton-carrousel bouton-suivant" aria-label="Suivant">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Carrousel Films 2 -->
+                <div class="carrousel-films">
+                    <button class="bouton-carrousel bouton-precedent" aria-label="Précédent">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="grille-films" data-carrousel="2">
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/1917.jpg" alt="Black Widow">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">1917</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2019</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/shang-chi.jpg" alt="F9">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">shang-chi and the </h3>
+                                <h3>Legends of the Ten Rings </h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/casino-royale.jpg" alt="Cruella">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">casino-royale</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Comedy/Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2006</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/dark-knight.jpg" alt="A Quiet Place 2">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film"> The dark-knight</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Horror/Aventure</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2008]</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/panther.jpg" alt="Luca">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Black panther</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action/Animated</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="bouton-carrousel bouton-suivant" aria-label="Suivant">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Carrousel Films 3 -->
+                <div class="carrousel-films">
+                    <button class="bouton-carrousel bouton-precedent" aria-label="Précédent">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="grille-films" data-carrousel="3">
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/venom.jpg" alt="Space Jam">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">venom</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Animated</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/gladiator.jpg" alt="The Suicide Squad">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Gladiator</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Action</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/interstaller.jpg" alt="Jungle Cruise">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Interstaller</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Adventure</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/saving-private-ryan.jpg" alt="Free Guy">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Saving-private</h3>
+                                <h3>Ryan</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Comedy</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2021</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carte-film">
+                            <div class="carte-film-image">
+                                <img src="movies/captain-marvel.jpg" alt="Dune">
+                                <div class="overlay-lecture">
+                                    <div class="icone-lecture">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carte-film-info">
+                                <h3 class="titre-film">Captain Marvel</h3>
+                                <div class="details-film">
+                                    <span class="genre-film">Sci-Fi</span>
+                                    <span>•</span>
+                                    <span class="annee-film">2019</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="bouton-carrousel bouton-suivant" aria-label="Suivant">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <button class="bouton-charger-plus">LOAD MORE</button>
+            </div>
+        </section>
+
+        <!-- Section Catégories -->
+        <section id="category" class="section-categories">
+            <div class="conteneur-principal">
+                <h2 class="titre-section">Category</h2>
+                
+                <div class="grille-categories">
+                    <div class="carte-categorie">
+                        <img src="images/action.jpg" alt="Action" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Action</h3>
+                            <p class="nombre-films">100</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/comedy.jpg" alt="Comedy" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Comedy</h3>
+                            <p class="nombre-films">50</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/thriller.webp" alt="Thriller" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Thriller</h3>
+                            <p class="nombre-films">20</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/horror.jpg" alt="Horror" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Horror</h3>
+                            <p class="nombre-films">80</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/adventure.jpg" alt="Adventure" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Adventure</h3>
+                            <p class="nombre-films">100</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/animated.jpg" alt="Animated" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Animated</h3>
+                            <p class="nombre-films">50</p>
+                        </div>
+                    </div>
+
+                    <div class="carte-categorie">
+                        <img src="images/crime.jpg" alt="Crime" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Crime</h3>
+                            <p class="nombre-films">20</p>
+                        </div>
+                    </div>
+
+                   
+                    <div class="carte-categorie">
+                        <img src="images/funny.jpeg" alt="Sci-Fi" class="image-categorie">
+                        <div class="overlay-categorie"></div>
+                        <div class="contenu-categorie">
+                            <h3 class="titre-categorie">Sci-Fi</h3>
+                            <p class="nombre-films">80</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Live TV -->
+        <section id="live" class="section-live">
+            <div class="conteneur-principal">
+                <div class="entete-live">
+                    <h2 class="titre-section">
+                        <span class="point-live"></span>
+                        Live Tv Shows
+                    </h2>
+                </div>
+
+                <div class="carrousel-live">
+                    <button class="bouton-carrousel bouton-precedent" aria-label="Précédent">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="grille-live">
+                        <div class="carte-live">
+                            <img src="images/vikins.jpg" alt="Live Show 1" class="image-live">
+                            <div class="overlay-live"></div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+
+                        <div class="carte-live">
+                            <img src="images/got.jpg" alt="Live Show 2" class="image-live">
+                            <div class="overlay-live"></div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+
+                        <div class="carte-live">
+                            <img src="images/planet.jpg" alt="Live Show 3" class="image-live">
+                            <div class="overlay-live"></div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+
+                        <div class="carte-live">
+                            <img src="movies/endgame.jpg" alt="Live Show 4" class="image-live">
+                            <div class="overlay-live"></div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+
+                        <div class="carte-live">
+                            <img src="movies/ww84.jpg" alt="Live Show 5" class="image-live">
+                            <div class="overlay-live"></div>
+                            <span class="badge-live">LIVE</span>
+                        </div>
+                    </div>
+
+                    <button class="bouton-carrousel bouton-suivant" aria-label="Suivant">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pied-page">
+        <div class="conteneur-principal">
+            <div class="grille-footer">
+                <div class="section-info">
+                    <h3 class="logo-footer">Cine<span class="logo-accent">Flix</span></h3>
+                    <p class="description-footer">Movie database HTML Template</p>
+                    <div class="icones-sociales">
+                        <a href="#" class="icone-social" aria-label="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="icone-social" aria-label="Twitter">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="icone-social" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="icone-social" aria-label="TikTok">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3V0Z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="icone-social" aria-label="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="section-navigation">
+                    <h4 class="titre-footer-section">Browse</h4>
+                    <ul class="liste-liens">
+                        <li><a href="#" class="lien-footer">Live TV</a></li>
+                        <li><a href="#" class="lien-footer">Live News</a></li>
+                        <li><a href="#" class="lien-footer">Live Sports</a></li>
+                        <li><a href="#" class="lien-footer">Streaming Library</a></li>
+                    </ul>
+                </div>
+
+                <div class="section-aide">
+                    <h4 class="titre-footer-section">Help</h4>
+                    <ul class="liste-liens">
+                        <li><a href="#" class="lien-footer">Account & Billing</a></li>
+                        <li><a href="#" class="lien-footer">Plans & Pricing</a></li>
+                        <li><a href="#" class="lien-footer">Supported devices</a></li>
+                        <li><a href="#" class="lien-footer">Accessibility</a></li>
+                    </ul>
+                </div>
+
+                <div></div>
+            </div>
+
+            <div class="bas-footer">
+                <div class="liens-legaux">
+                    <a href="#" class="lien-legal">Privacy policy</a>
+                    <a href="#" class="lien-legal">Terms and conditions</a>
+                </div>
+                <p class="copyright">© copyright 2021 CineFlix</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
